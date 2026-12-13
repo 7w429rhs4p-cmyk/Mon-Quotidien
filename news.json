@@ -1,0 +1,277 @@
+{
+ "label": "Dimanche 13 décembre",
+ "marketDate": "Clôture du vendredi 11 décembre",
+ "markets": [
+  {
+   "n": "CAC 40",
+   "close": "8 230,29",
+   "day": "-0,37 %",
+   "week": "-1,40 %"
+  },
+  {
+   "n": "DAX",
+   "close": "n.d.",
+   "day": "-1,31 %",
+   "week": "n.d."
+  },
+  {
+   "n": "S&P 500",
+   "close": "7 066,17",
+   "day": "+0,28 %",
+   "week": "-3,2 %"
+  },
+  {
+   "n": "Dow Jones",
+   "close": "48 993,88",
+   "day": "-0,31 %",
+   "week": "-3,5 %"
+  },
+  {
+   "n": "Nasdaq",
+   "close": "23 587,96",
+   "day": "+1,09 %",
+   "week": "-2,5 %"
+  },
+  {
+   "n": "Brent ($)",
+   "close": "84,77",
+   "day": "-6,00 %",
+   "week": "-7,49 %"
+  },
+  {
+   "n": "Or ($)",
+   "close": "3 727,10",
+   "day": "+1,22 %",
+   "week": "-1,05 %"
+  }
+ ],
+ "marketSources": [
+  {
+   "t": "Boursorama",
+   "u": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-forte-baisse-des-prix-du-petrole-b85285b78f9c35aa4ee4a22d7b2663db"
+  },
+  {
+   "t": "Eurasia Business News",
+   "u": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/"
+  },
+  {
+   "t": "Upside24",
+   "u": "https://www.upside24.com/articles/semaine-cac-40-totalenergies-perd-avec-brent"
+  }
+ ],
+ "oise": [
+  {
+   "title": "Compiègne : tir de mortier au lycée",
+   "text": "Un nouveau tir de mortier a été signalé au lycée Mireille-Grenet (11 décembre).",
+   "sources": [
+    {
+     "t": "Évasion",
+     "u": "https://www.evasionfm.com/compiegne-nouveau-tir-de-mortier-dans-le-lycee-mireille-grenet"
+    }
+   ]
+  },
+  {
+   "title": "Andeville perdra sa Poste",
+   "text": "La fermeture du bureau est annoncée pour 2027 (10 décembre).",
+   "sources": [
+    {
+     "t": "Évasion",
+     "u": "https://www.evasionfm.com/andeville-va-perdre-son-bureau-de-poste-en-2027"
+    }
+   ]
+  },
+  {
+   "title": "Surendettement en hausse",
+   "text": "Le phénomène gagne du terrain dans le département (10 décembre).",
+   "sources": [
+    {
+     "t": "Évasion",
+     "u": "https://www.evasionfm.com/le-surendettement-gagne-du-terrain-dans-l-oise"
+    }
+   ]
+  },
+  {
+   "title": "Beauvais : métiers de la santé",
+   "text": "La 4e édition du forum des métiers de la santé et du soin se prépare (11 décembre).",
+   "sources": [
+    {
+     "t": "La Gazette",
+     "u": "https://www.lagazettefrance.fr/article/a-beauvais-le-forum-des-metiers-de-la-sante-et-du-soin-prepare-sa-quatrieme-edition"
+    }
+   ]
+  }
+ ],
+ "psg": [
+  {
+   "title": "Infirmerie",
+   "text": "Akliouche est signalé malade et touché à la hanche (12 décembre). Doué et Kvaratskhelia restent absents, rupture du ligament croisé.",
+   "sources": [
+    {
+     "t": "Foot Mercato",
+     "u": "https://www.footmercato.net/live/7194664593900282925-paris-saint-germain-vs-paris-fc"
+    }
+   ]
+  },
+  {
+   "title": "Mercato : un attaquant visé (rumeur)",
+   "text": "Le PSG envisagerait une recrue offensive cet hiver, sans se presser avant fin janvier (1er décembre).",
+   "sources": [
+    {
+     "t": "Foot en France",
+     "u": "https://www.footenfrance.fr/PSG-Doue-et-Kvaratskhelia-out-Paris-fixe-son-objectif-mercato_a4626.html"
+    }
+   ]
+  }
+ ],
+ "st": [],
+ "monde": [
+  {
+   "title": "💥 Explosion meurtrière en Serbie",
+   "text": "Une explosion dans une usine de défense à Barič, près de Belgrade, a fait au moins 11 morts et plus de 1 700 blessés le 12 décembre. La cause reste inconnue.",
+   "sources": [
+    {
+     "t": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
+    }
+   ]
+  },
+  {
+   "title": "🇨🇺 Cuba sous pression",
+   "text": "Selon The Atlantic, Washington étudie une opération militaire d'ici fin 2026. Donald Trump écarte une intervention imminente, mais prévient que « quelque chose va se passer ».",
+   "sources": [
+    {
+     "t": "APA",
+     "u": "https://en.apa.az/america/trump-may-launch-military-operation-against-cuba-by-year-end-541780"
+    },
+    {
+     "t": "Presse Évasion",
+     "u": "https://www.presse-evasion.fr/article/revue-presse-13-12-2026"
+    }
+   ]
+  },
+  {
+   "title": "🇺🇦 Ukraine : nouvelle nuit de drones",
+   "text": "La Russie a lancé 105 drones dans la nuit du 12 au 13 décembre. Le bilan sur 24 heures est d'au moins 2 morts et 23 blessés.",
+   "sources": [
+    {
+     "t": "Bytes Europe",
+     "u": "https://www.byteseu.com/2585134/"
+    }
+   ]
+  },
+  {
+   "title": "🛢️ Semaine noire pour Wall Street et le pétrole",
+   "text": "Les trois grands indices américains perdent entre 2,5 et 3,5 % sur la semaine. Le Brent recule de 7,5 %.",
+   "sources": [
+    {
+     "t": "Eurasia Business News",
+     "u": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/"
+    }
+   ]
+  },
+  {
+   "title": "🇺🇸 Budget américain",
+   "text": "Le Sénat a évité une paralysie de l'administration, après un premier vote de la Chambre.",
+   "sources": [
+    {
+     "t": "Euronews / Yahoo",
+     "u": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-13th-170026158.html"
+    },
+    {
+     "t": "Al-Monitor",
+     "u": "https://al-monitor.com/originals/2026/12/us-house-votes-avert-shutdown-senate-fails-advance-its-own-package"
+    }
+   ]
+  }
+ ],
+ "politique": [
+  {
+   "title": "Budget 2027 : 4 milliards d'effort en plus",
+   "text": "Sébastien Lecornu porte l'effort à 58 milliards d'euros et abaisse la prévision de croissance 2027 à 0,5 % (11 décembre).",
+   "sources": [
+    {
+     "t": "LCP",
+     "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-prevoit-un-effort-supplementaire-de-quatre-milliards-d"
+    }
+   ]
+  },
+  {
+   "title": "Donations et logement",
+   "text": "Le plafond des dons familiaux exonérés passerait à 70 000 € et le prêt à taux zéro serait élargi aux moins de 35 ans dans l'ancien.",
+   "sources": [
+    {
+     "t": "LCP",
+     "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-prevoit-un-effort-supplementaire-de-quatre-milliards-d"
+    }
+   ]
+  },
+  {
+   "title": "Présidentielle 2027",
+   "text": "Les Écologistes choisissent à 67 % de soutenir Jean-Luc Mélenchon, au détriment de la candidature de Marine Tondelier.",
+   "sources": [
+    {
+     "t": "France 24",
+     "u": "https://france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier"
+    }
+   ]
+  }
+ ],
+ "france": [
+  {
+   "title": "Vie chère : manifestations tendues",
+   "text": "Des rassemblements ont eu lieu le 12 décembre dans plusieurs villes, avec des heurts et des interpellations, notamment à Strasbourg, Toulouse et Grenoble.",
+   "sources": [
+    {
+     "t": "Ma vigilance",
+     "u": "https://mavigilance.fr/jour/2026-12-12"
+    }
+   ]
+  },
+  {
+   "title": "Mobilisation contre CNews",
+   "text": "Une quinzaine de manifestations demandaient le retrait de sa fréquence TNT, dont environ 2 100 personnes à Paris selon la police.",
+   "sources": [
+    {
+     "t": "Ma vigilance",
+     "u": "https://mavigilance.fr/jour/2026-12-12"
+    }
+   ]
+  },
+  {
+   "title": "Verglas dans l'Est",
+   "text": "Plusieurs départements du Grand Est en vigilance jaune neige-verglas ce dimanche.",
+   "sources": [
+    {
+     "t": "France 3",
+     "u": "https://france3-regions.franceinfo.fr/grand-est/meurthe-et-moselle/nancy/cinq-departements-du-grand-est-places-en-vigilance-jaune-pluie-verglacante-dimanche-13-decembre-3465398.html"
+    }
+   ]
+  }
+ ],
+ "meteo": [
+  {
+   "date": "2026-12-13",
+   "text": "🌧️ 7° / 11° · nuageux, pluie possible"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "☁️ 7° / 11° · nuageux"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "☁️ 8° / 11° · nuageux"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "🌦️ 7° / 9° · bruine"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "⛅ 7° / 9° · éclaircies"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "🌧️ 8° / 10° · pluie"
+  }
+ ]
+}
