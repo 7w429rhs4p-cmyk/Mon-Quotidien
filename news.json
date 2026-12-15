@@ -3,130 +3,134 @@
   {
    "sources": [
     {
-     "t": "Stéphane Larue",
-     "u": "https://stephanelarue.com/greve-saint-lazare-lignes-l-j-et-rer-a-reduits-lundi-la-ligne-u-renforcee/"
+     "t": "Infos Yvelines",
+     "u": "https://www.infosyvelines.fr/articles/yvelines-greve-ligne-rer-transports-perturbes-mardi"
     }
    ],
-   "text": "Trafic très réduit ce lundi sur les lignes L et J. Le RER A est aussi touché à l'ouest.",
-   "title": "🚆 Grève à Saint-Lazare"
+   "text": "Ce mardi : environ 1 train sur 3 sur des branches de la ligne L, 3 sur 4 sur une partie du RER A. La ligne J revient à la normale.",
+   "title": "🚆 Grève SNCF en Île-de-France"
   },
   {
    "sources": [
     {
-     "t": "Seven Radio",
-     "u": "https://sevenradio.fr/2026/12/14/mobilisation-lyceenne-a-paris-la-prefecture-interdit-les-attroupements-autour-de-16-etablissements/"
+     "t": "Le JDD",
+     "u": "https://www.lejdd.fr/Societe/blocages-lyceens-1-000-eleves-exclus-et-30-personnels-mis-en-cause-191266"
     }
    ],
-   "text": "La préfecture de police interdit les attroupements près de 16 lycées cette semaine. Des représentants lycéens ont saisi la justice.",
-   "title": "🏫 Lycées parisiens : rassemblements interdits"
+   "text": "Le ministre de l'Éducation fait ce bilan après les violences liées aux blocages, qui reculent nettement.",
+   "title": "🏫 Lycées : environ 1 000 exclusions"
   },
   {
    "sources": [
     {
-     "t": "Évasion",
-     "u": "https://www.evasionfm.com/plus-de-1-000-postes-a-pourvoir-dans-le-secteur-de-la-sante-dans-les-hauts-de-france"
+     "t": "Reuters via Devdiscourse",
+     "u": "https://www.devdiscourse.com/article/international/4020858-reuters-world-news-summary"
     }
    ],
-   "text": "Plus de 1 000 postes sont à pourvoir dans la santé et le social dans les Hauts-de-France, surtout en intérim (annonce du 10 décembre).",
-   "title": "🩺 Santé : plus de 1 000 postes"
+   "text": "L'Union européenne vise trois Iraniens et une entité pour une attaque contre des supermarchés français.",
+   "title": "💻 Cyberattaque : l'UE sanctionne"
   }
  ],
- "label": "Lundi 14 décembre",
- "marketDate": "Clôture du vendredi 11 décembre",
+ "label": "Mardi 15 décembre",
+ "marketDate": "Clôture du lundi 14 décembre",
  "marketSources": [
   {
    "t": "Boursorama",
-   "u": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-forte-baisse-des-prix-du-petrole-d5eb5770c766f932c53ab8e8095a9b76"
+   "u": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-ordre-disperse-attentisme-face-au-g20-et-a-la-politique-monetaire-a7c8beb797e7ea03bec1ae39cd377364"
   },
   {
-   "t": "Ariva",
-   "u": "https://www.ariva.de/news/aktien-frankfurt-schluss-dax-bremst-die-talfahrt-miese-12238981"
+   "t": "Onvista",
+   "u": "https://www.onvista.de/news/2026/12-14-roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-zinsentscheidungen-0-10-26592045"
   },
   {
-   "t": "La Nacion",
-   "u": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+   "t": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
   },
   {
-   "t": "EnergyNow",
-   "u": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+   "t": "Rigzone",
+   "u": "https://www.rigzone.com/news/wire/oil_rises_as_supply_risks_cloud_surplus_outlook-14-dec-2026-185311-article/"
   },
   {
-   "t": "The Library (or au comptant)",
-   "u": "https://thelibraryestate.com/precious-metals-daily-briefing-gold-ends-week-lower-despite-friday-rebound-as-oil-falls-and-dollar-holds-near-high-dec-12-2026/"
+   "t": "USAGOLD",
+   "u": "https://www.usagold.com/daily-precious-metals-market-report-december-14-2026/"
   }
  ],
  "markets": [
   {
-   "close": "8 230,29",
-   "day": "-0,37 %",
+   "close": "8 216,08",
+   "day": "-0,17 %",
    "n": "CAC 40",
-   "week": "-1,40 %"
+   "week": "-0,17 %"
   },
   {
-   "close": "25 315,60",
-   "day": "-1,13 %",
+   "close": "25 358,32",
+   "day": "+0,17 %",
    "n": "DAX",
-   "week": "-2,32 %"
+   "week": "+0,17 %"
   },
   {
-   "close": "7 066,17",
-   "day": "+0,28 %",
+   "close": "6 984,58",
+   "day": "-1,15 %",
    "n": "S&P 500",
-   "week": "-3,16 %"
+   "week": "-1,15 %"
   },
   {
-   "close": "48 993,88",
-   "day": "-0,31 %",
+   "close": "48 499,55",
+   "day": "-1,01 %",
    "n": "Dow Jones",
-   "week": "-3,48 %"
+   "week": "-1,01 %"
   },
   {
-   "close": "23 587,96",
-   "day": "+1,09 %",
+   "close": "23 308,75",
+   "day": "-1,18 %",
    "n": "Nasdaq",
-   "week": "-2,48 %"
+   "week": "-1,18 %"
   },
   {
-   "close": "84,77",
-   "day": "-6,00 %",
+   "close": "84,78",
+   "day": "+0,01 %",
    "n": "Brent ($)",
-   "week": "-7,49 %"
+   "week": "+0,01 %"
   },
   {
-   "close": "3 732,06",
-   "day": "+1,32 %",
+   "close": "3 688,40",
+   "day": "-1,13 %",
    "n": "Or ($)",
-   "week": "-1,65 %"
+   "week": "-1,13 %"
   }
  ],
  "meteo": [
   {
-   "date": "2026-12-14",
-   "text": "☁️ 5° / 10° · couvert"
-  },
-  {
    "date": "2026-12-15",
-   "text": "☁️ 8° / 10° · couvert"
+   "text": "☁️ 8° / 11° · couvert"
   },
   {
    "date": "2026-12-16",
-   "text": "☁️ 7° / 10° · nuageux"
+   "text": "☁️ 7° / 9° · nuageux"
   },
   {
    "date": "2026-12-17",
-   "text": "🌦️ 6° / 9° · averses éparses"
+   "text": "☁️ 7° / 9° · nuageux, averses possibles"
   },
   {
    "date": "2026-12-18",
-   "text": "🌧️ 6° / 8° · pluie légère"
+   "text": "☁️ 6° / 9° · nuageux"
   },
   {
    "date": "2026-12-19",
-   "text": "🌧️ 6° / 10° · pluie"
+   "text": "🌧️ 8° / 11° · pluie et vent"
   },
   {
    "date": "2026-12-20",
-   "text": "🌧️ 5° / 8° · pluie légère"
+   "text": "🌦️ 6° / 9° · bruine"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "🌦️ 6° / 8° · bruine"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "🌦️ 4° / 8° · bruine"
   }
  ],
  "monde": [
@@ -134,55 +138,45 @@
    "sources": [
     {
      "t": "Reuters via Devdiscourse",
-     "u": "https://www.devdiscourse.com/article/international/4020547-reuters-world-news-summary"
+     "u": "https://www.devdiscourse.com/article/international/4020967-trump-opens-g20-florida-summit-with-trade-push-tensions-over-ukraine"
     }
    ],
-   "text": "Le sommet s'ouvre ce lundi en Floride, sur fond de guerres en Ukraine et en Iran. Donald Trump doit y dîner avec Xi Jinping à la clôture.",
-   "title": "🌍 G20 à Miami"
-  },
-  {
-   "sources": [
-    {
-     "t": "Reuters via Yahoo",
-     "u": "https://www.yahoo.com/news/articles/earthquake-northwest-china-kills-39-031000976.html"
-    }
-   ],
-   "text": "Un séisme de magnitude 5,8 a frappé la province du Gansu lundi à l'aube. Bilan provisoire : au moins 39 morts, des dizaines de personnes coincées.",
-   "title": "🏚️ Séisme meurtrier en Chine"
+   "text": "Donald Trump a ouvert le sommet. L'invitation de Vladimir Poutine en visio, sans Volodymyr Zelensky, inquiète des Européens.",
+   "title": "🌍 G20 en Floride"
   },
   {
    "sources": [
     {
      "t": "Al Jazeera",
      "u": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib"
-    }
-   ],
-   "text": "Les Gardiens de la révolution disent avoir attaqué une base au Koweït. Donald Trump annonce qu'il opposera son veto à tout texte limitant les opérations contre l'Iran.",
-   "title": "🛢️ Guerre avec l'Iran"
-  },
-  {
-   "sources": [
-    {
-     "t": "Reuters via Devdiscourse",
-     "u": "https://www.devdiscourse.com/article/international/4020547-reuters-world-news-summary"
     },
     {
-     "t": "Reuters",
-     "u": "https://www.reuters.com/world/europe/serbia-seeks-cause-blasts-explosives-plant-residents-sift-rubble-2026-12-13/"
+     "t": "Reuters via Devdiscourse",
+     "u": "https://www.devdiscourse.com/article/international/4020858-reuters-world-news-summary"
     }
    ],
-   "text": "Le bilan des explosions dans une usine d'explosifs est d'au moins 13 à 14 morts selon les sources. La cause reste à établir.",
-   "title": "💥 Explosions en Serbie"
+   "text": "Des pétroliers ont été touchés, l'Iran évoque des mines. Le nombre diffère selon les sources : quatre ou huit, à confirmer.",
+   "title": "🚢 Tensions dans le détroit d'Ormuz"
   },
   {
    "sources": [
     {
      "t": "Reuters via Devdiscourse",
-     "u": "https://www.devdiscourse.com/article/international/4020547-reuters-world-news-summary"
+     "u": "https://www.devdiscourse.com/article/international/4020858-reuters-world-news-summary"
     }
    ],
-   "text": "Des manifestants soutenus par Benyamin Nétanyahou ont protesté contre le nouveau gouvernement de Gadi Eisenkot. Des heurts avec la police ont eu lieu.",
-   "title": "🇮🇱 Tensions à Tel-Aviv"
+   "text": "Le bilan provisoire dans le Gansu monte à au moins 61 morts. Des milliers de logements sont endommagés.",
+   "title": "🏚️ Séisme en Chine"
+  },
+  {
+   "sources": [
+    {
+     "t": "Reuters via Devdiscourse",
+     "u": "https://www.devdiscourse.com/article/international/4020858-reuters-world-news-summary"
+    }
+   ],
+   "text": "Le nouveau gouvernement a voté l'ouverture d'une commission d'enquête d'État sur les failles de sécurité.",
+   "title": "🇮🇱 Israël : enquête sur le 7 octobre"
   }
  ],
  "oise": [
@@ -190,53 +184,53 @@
    "sources": [
     {
      "t": "Évasion",
-     "u": "https://www.evasionfm.com/compiegne-nouveau-tir-de-mortier-dans-le-lycee-mireille-grenet"
+     "u": "https://www.evasionfm.com/combien-de-radars-surveillent-votre-conduite-dans-l-oise"
     }
    ],
-   "text": "Un mortier a été tiré jeudi dans un couloir vide du lycée Mireille-Grenet, sans blessé. Une enquête est ouverte.",
-   "title": "🏫 Compiègne : tir de mortier au lycée"
+   "text": "109 radars recensés par touslesradars.fr, qui place le département en tête en France. La RN31 en compte 8.",
+   "title": "🚗 Radars : l'Oise très équipée"
   },
   {
    "sources": [
     {
      "t": "Évasion",
-     "u": "https://www.evasionfm.com/le-surendettement-gagne-du-terrain-dans-l-oise"
+     "u": "https://www.evasionfm.com/que-faire-ce-week-end-dans-l-oise-55"
     }
    ],
-   "text": "Près de 2 200 dossiers déposés de janvier à novembre, soit 12,5 % de plus sur un an.",
-   "title": "💶 Surendettement en hausse"
+   "text": "Il est prévu le 19 décembre devant la mairie. De la pluie et du vent sont annoncés ce jour-là : à vérifier.",
+   "title": "🎆 Gouvieux : feu d'artifice samedi"
   },
   {
    "sources": [
     {
      "t": "Évasion",
-     "u": "https://www.evasionfm.com/andeville-va-perdre-son-bureau-de-poste-en-2027"
+     "u": "https://www.evasionfm.com/que-faire-ce-week-end-dans-l-oise-55"
     }
    ],
-   "text": "Le bureau de poste fermera en 2027. Une agence postale communale doit prendre le relais au même endroit.",
-   "title": "📮 Andeville : la Poste change"
-  },
-  {
-   "sources": [
-    {
-     "t": "Évasion",
-     "u": "https://www.evasionfm.com/les-vitraux-de-notre-dame-de-paris-a-pierrefonds-pas-si-sur"
-    }
-   ],
-   "text": "L'exposition des anciens vitraux de Notre-Dame au château, annoncée par l'Élysée, ne serait qu'à l'étude selon le ministère de la Culture.",
-   "title": "🏰 Vitraux à Pierrefonds : à confirmer"
+   "text": "Deux séances annoncées mercredi 16 décembre, à 14h et 17h.",
+   "title": "🎪 Margny : cirque de Noël"
   }
  ],
  "politique": [
   {
    "sources": [
     {
-     "t": "La Libre (AFP)",
-     "u": "https://www.lalibre.be/dernieres-depeches/2026/12/14/budget-quatre-motions-de-censure-pour-le-prix-dune-lecornu-attendu-sur-les-depenses-SDYE4GL4UJDLDAW3N6QBXEZ5NE/"
+     "t": "LCP",
+     "u": "https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493"
     }
    ],
-   "text": "Quatre motions de censure de la gauche sont débattues ce lundi. Elles devraient échouer, faute de soutien du RN. Un nouveau 49.3 doit suivre.",
-   "title": "🏛️ Budget 2027 : censure examinée"
+   "text": "Les quatre motions de gauche ont échoué lundi. Sébastien Lecornu a enclenché deux nouveaux 49.3 sur les dépenses.",
+   "title": "🏛️ Budget 2027 : censures rejetées"
+  },
+  {
+   "sources": [
+    {
+     "t": "LCP",
+     "u": "https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493"
+    }
+   ],
+   "text": "Le RN n'a pas soutenu les motions. Il met en avant des concessions obtenues sur la Sécurité sociale.",
+   "title": "🗳️ Le RN ne vote pas la censure"
   },
   {
    "sources": [
@@ -245,34 +239,20 @@
      "u": "https://fr.euronews.com/2026/12/13/presidentielle-2027-les-ecologistes-se-rangent-derriere-melenchon"
     }
    ],
-   "text": "Les militants ont approuvé l'accord avec LFI à 67 %. Marine Tondelier retire sa candidature à la présidentielle.",
-   "title": "🤝 Les Écologistes rallient Mélenchon"
-  },
-  {
-   "sources": [
-    {
-     "t": "Yahoo Actualités",
-     "u": "https://fr.news.yahoo.com/ministre-l%C3%A9ducation-nationale-assure-lensemble-143922621.html"
-    }
-   ],
-   "text": "Le ministre de l'Éducation prévient que les mesures annoncées aux lycéens dépendent de l'adoption du budget.",
-   "title": "🎓 Lycées : mesures liées au budget"
+   "text": "Les militants écologistes ont approuvé à 67 % l'accord avec LFI. Marine Tondelier retire sa candidature.",
+   "title": "🤝 Présidentielle : accord à gauche"
   }
  ],
  "psg": [
   {
    "sources": [
     {
-     "t": "Foot-sur7",
-     "u": "https://www.foot-sur7.fr/800862-le-psg-embarque-pour-doha-avec-deux-surprises-dans-son-groupe"
-    },
-    {
-     "t": "Dailymercato",
-     "u": "https://www.dailymercato.com/news/mercato-psg-doue-kvaratskhelia-blesses-voyage-doha-coupe-intercontinentale-koukaba"
+     "t": "Foot Mercato",
+     "u": "https://www.footmercato.net/a6850359952146049961-psg-le-groupe-pour-la-coupe-intercontinentale-avec-doue-et-kvaratskhelia"
     }
    ],
-   "text": "Ils voyagent avec le groupe pour des soins, avant la finale de la Coupe intercontinentale mercredi. Le gardien Longoni est aussi en soins. Fiabilité : officiel.",
-   "title": "Doué et Kvaratskhelia blessés, mais à Doha"
+   "text": "Avec le gardien Longoni, ils font le voyage mais sont blessés. Leur participation à la finale de mercredi n'est pas acquise. Fiabilité : officiel.",
+   "title": "Doué et Kvaratskhelia en soins à Doha"
   }
  ],
  "st": [
@@ -280,11 +260,11 @@
    "sources": [
     {
      "t": "Blog RCT",
-     "u": "https://www.blog-rct.com/les-bonnes-nouvelles-pourraient-affluer-pour-le-stade-toulousain/"
+     "u": "https://www.blog-rct.com/le-stade-toulousain-officialise-une-nouvelle-prolongation-de-contrat/"
     }
    ],
-   "text": "Meafou, Flament et Menoncello sont blessés ; Ntamack, Thomas et Remue sont en réathlétisation. Retour de Ntamack annoncé début 2027 (11 décembre). Fiabilité : très avancé.",
-   "title": "Point infirmerie"
+   "text": "Le pilier australien reste à Toulouse jusqu'en juin 2030. Fiabilité : officiel.",
+   "title": "Malachi Hawkes prolonge"
   }
  ]
 }
